@@ -5,13 +5,13 @@ window.RAAHE_CONTENT = {
   "openMic": {
     "events": [
       {
-        "date": "2026-10-17",
+        "date": "2027-01-09",
         "time": "5 pm onwards",
         "venue": "Starbucks, Vittal Mallya Road, Bengaluru",
-        "tickets": ""
+        "tickets": "https://link.district.in/DSTRKT/8xgbnfa0"
       }
     ],
-    "note": "Come to watch, or put your name down to play. Tickets are live now.",
+    "note": "We're turning three and giving back. A fundraiser open mic with U&I, raising money for Pushpak, their school for underprivileged kids. Come to watch, or put your name down to play.",
     "button": "Grab your tickets",
     "noneTitle": "Next date dropping soon",
     "noneNote": "We announce every open mic on Instagram first. Follow along so you hear about the next one before it sells out.",
@@ -141,7 +141,7 @@ window.RAAHE_CONTENT = {
     }
   ],
   "links": {
-    "tickets": "https://beacons.ai/raahe",
+    "tickets": "https://link.district.in/DSTRKT/8xgbnfa0",
     "program": "https://forms.gle/EJzCDZ1ePk9BEDeB6",
     "volunteer": "https://forms.gle/J3LD7gMRJDp9Z1qB9",
     "community": "https://chat.whatsapp.com/CGD7uKPn3BQFkPsDJWqenl",
